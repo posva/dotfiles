@@ -1,0 +1,40 @@
+--- a/src/indicator.ts
++++ b/src/indicator.ts
+@@ -30,6 +30,7 @@
+ import { PENGUIN_FRAME_MS, PENGUIN_POSES } from "./penguin.ts";
+ 
+ export const INDICATOR_MODES = [
++	"native",
+ 	"pulse",
+ 	"dance",
+ 	"dot",
+@@ -196,7 +197,7 @@
+ 		token === "dim" || token === "muted" ? theme.fg(token, text) : theme.fg(value, text);
+ }
+ 
+-const INTERVAL_MS: Record<IndicatorMode, number> = {
++const INTERVAL_MS: Record<Exclude<IndicatorMode, "native">, number> = {
+ 	pulse: 120,
+ 	dance: 110,
+ 	dot: 70,
+@@ -388,8 +389,10 @@
+ 	width: number,
+ 	fg: IndicatorFg = passthroughFg,
+ 	penguinStyle: PenguinStyle = "emoji",
+-): WorkingIndicatorOptions {
++): WorkingIndicatorOptions | undefined {
+ 	switch (mode) {
++		case "native":
++			return undefined;
+ 		case "dance":
+ 			return {
+ 				frames: danceFrames(animal, width, fg, penguinStyle),
+@@ -431,6 +434,8 @@
+ 		return ANIMALS[animal] ?? ANIMALS.penguin;
+ 	}
+ 	switch (mode) {
++		case "native":
++			return "⠋";
+ 		case "dot":
+ 			return "·";
+ 		case "scanner":
