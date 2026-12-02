@@ -2,6 +2,7 @@
 /agent/auth.json.*
 /agent/models-store.json
 /agent/sessions/
+/agent/missions/
 /agent/bin/
 /agent/install/
 /agent/cache/
