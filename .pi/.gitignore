@@ -9,3 +9,5 @@
 /agent/tmp/
 /agent/npm/
 /agent/git/
+/agent/pi-subagents/last-seen-version.json
+/agent/pi-web-access/last-seen-version.json
