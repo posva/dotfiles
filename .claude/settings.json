@@ -242,6 +242,7 @@
     }
   },
   "tui": "fullscreen",
+  "theme": "custom:alien-blood",
   "editorMode": "vim",
   "autoCompactEnabled": true,
   "agentPushNotifEnabled": true,
