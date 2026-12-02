@@ -22,6 +22,7 @@ __backup-*/
 .config/firebase
 .config/gh
 .config/github-copilot
+.config/pi/web-search-cache/
 .config/htop
 .config/.nuxtrc
 .config/.nuxt

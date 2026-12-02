@@ -14,5 +14,16 @@
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-interactive-shell\",\"scope\":\"user\"}": "0.18.0"
+  },
+  "hideThinkingBlock": true,
+  "showHardwareCursor": true,
+  "outputPad": 0,
+  "followUpMode": "one-at-a-time",
+  "defaultProjectTrust": "ask",
+  "tuiMode": "fullscreen",
+  "theme": "system/system",
+  "modelThinkingLevels": {
+    "github-copilot/gpt-6.1-sol": "medium",
+    "github-copilot/claude-opus-5.5": "medium"
   }
 }
