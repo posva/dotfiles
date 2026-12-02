@@ -1,0 +1,11 @@
+/agent/auth.json
+/agent/auth.json.*
+/agent/models-store.json
+/agent/sessions/
+/agent/bin/
+/agent/install/
+/agent/cache/
+/agent/logs/
+/agent/tmp/
+/agent/npm/
+/agent/git/
