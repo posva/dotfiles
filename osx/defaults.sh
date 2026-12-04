@@ -173,3 +173,5 @@ killall SystemUIServer
 killall Safari
 killall Dock
 killall Finder
+# Last: this closes the terminal when the script runs in Rex. Sessions stay on the server.
+killall Rex
