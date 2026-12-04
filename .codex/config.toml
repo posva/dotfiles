@@ -3,6 +3,8 @@
 service_tier = "default"
 approvals_reviewer = "auto_review"
 model_provider = "vercel"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
 
 [model_providers.vercel.auth]
 command = "/usr/bin/security"
@@ -28,6 +30,11 @@ args = [
   "-w",
 ]
 
+[desktop]
+followUpQueueMode = "steer"
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = true
+
 [tui]
 # Disable Astra stars in the text input.
 whimsy = false
@@ -41,6 +48,7 @@ status_line = [
   "current-dir",
   "git-branch",
 ]
+screen_reader_detection_done = true
 
 # projects
 
