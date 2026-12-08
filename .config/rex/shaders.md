@@ -1,7 +1,7 @@
 # Cursor shaders
 
 Rex uses the built-in Comet cursor shader. The settings are saved in
-`~/dotfiles/osx/defaults.sh`, with the other Rex appearance settings.
+`~/dotfiles/osx/rex.defaults.sh`, with the other Rex appearance settings.
 To apply only these settings:
 
 ```sh
